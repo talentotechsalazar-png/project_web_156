@@ -1,0 +1,23 @@
+body {
+    background-color: antiquewhite;
+    text-align: center;
+}
+
+h1 {
+    font-size: 50px;
+}
+
+p {
+    font-size: 25px;
+    text-align: justify;
+    margin: 3%;
+}
+
+button {
+    background-color: black;
+    color: aliceblue;
+    font-size: 30px;
+    border-radius: 10px;
+    padding: 7px;
+    margin: 1%;
+}
